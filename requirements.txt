@@ -1,0 +1,7 @@
+httpx
+tenacity
+tqdm
+orjson
+pandas
+pyarrow
+beautifulsoup4
