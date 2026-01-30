@@ -1,0 +1,7 @@
+/logs
+/output
+/output_with_metacritic
+/output_csv_merged
+/output_result
+.venv
+.env
