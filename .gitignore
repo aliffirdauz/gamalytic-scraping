@@ -5,3 +5,4 @@
 /output_result
 .venv
 .env
+/scraping-publisher-gamalytic/publishers_detail/*
