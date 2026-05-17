@@ -6,3 +6,6 @@
 .venv
 .env
 /scraping-publisher-gamalytic/publishers_detail/*
+/scraping-publisher-gamalytic/final_result.csv
+/scraping-publisher-gamalytic/sample.csv
+/scraping-publisher-gamalytic/sample_reputable.csv

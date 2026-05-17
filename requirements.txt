@@ -5,3 +5,5 @@ orjson
 pandas
 pyarrow
 beautifulsoup4
+requests
+rapidfuzz
